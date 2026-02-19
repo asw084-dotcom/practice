@@ -1,0 +1,41 @@
+<html>
+<head>
+    <style type="text/css">
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+    }
+    h2 {
+        color: #3545c5;
+    }
+    </style>
+</head>
+<body>
+
+<h2>Problem 1: Times Table</h2>
+
+<script>
+function timesTable(number) {
+    for (var i = 1; i <= 12; i++) {
+        document.write(number + " x " + i + " = " + (number * i) + "<br>");
+    }
+}
+
+var userNumber = prompt("Enter a number to see its times table:");
+timesTable(userNumber);
+</script>
+
+<h2>Problem 2: Fahrenheit to Celsius</h2>
+
+<script>
+function fahr2cels(ftemp) {
+    return (ftemp - 32) * 5 / 9;
+}
+
+document.write("32°F = " + fahr2cels(32) + "°C <br>");
+document.write("98.6°F = " + fahr2cels(98.6) + "°C <br>");
+document.write("212°F = " + fahr2cels(212) + "°C <br>");
+</script>
+
+</body>
+</html>
